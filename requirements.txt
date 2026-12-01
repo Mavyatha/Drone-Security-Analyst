@@ -1,0 +1,19 @@
+streamlit>=1.40.0
+opencv-python-headless>=4.10.0
+sqlalchemy>=2.0.35
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+python-dotenv>=1.0.1
+pandas>=2.2.0
+pillow>=10.4.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-google-genai>=2.0.0
+google-genai>=1.0.0
+openai>=1.50.0
+requests>=2.32.0
+pytest>=8.3.0
+fpdf2>=2.8.0
+# Optional for PostgreSQL cloud deployment (uncomment or keep for Supabase):
+psycopg2-binary>=2.9.9

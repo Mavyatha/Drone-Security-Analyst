@@ -1,0 +1,96 @@
+{
+  "scenario_name": "Standard 24-Hour Property Patrol Simulation",
+  "property_name": "FlytBase Demo Facility",
+  "simulated": true,
+  "disclaimer": "These frame descriptions and telemetry records are simulated inputs for Demo Mode and do not represent real Vision Language Model pixel analysis.",
+  "frames": [
+    {
+      "frame_id": "frame_001",
+      "timestamp": "2026-12-01T12:00:00",
+      "location": "Main Gate",
+      "camera_position": "North-Gate-Wide",
+      "drone_lat": 37.421998,
+      "drone_lon": -122.084000,
+      "altitude_m": 25.0,
+      "drone_status": "PATROLLING",
+      "description": "Frame 1: Blue Ford F150 near the main gate."
+    },
+    {
+      "frame_id": "frame_002",
+      "timestamp": "2026-12-01T12:15:00",
+      "location": "Garage",
+      "camera_position": "East-Garage-Zoom",
+      "drone_lat": 37.422150,
+      "drone_lon": -122.083850,
+      "altitude_m": 22.5,
+      "drone_status": "PATROLLING",
+      "description": "Frame 2: Blue Ford F150 spotted at garage, 12:15."
+    },
+    {
+      "frame_id": "frame_003",
+      "timestamp": "2026-12-01T13:10:00",
+      "location": "Garage",
+      "camera_position": "East-Garage-Overview",
+      "drone_lat": 37.422160,
+      "drone_lon": -122.083840,
+      "altitude_m": 24.0,
+      "drone_status": "PATROLLING",
+      "description": "Frame 3: Two people walking near the garage."
+    },
+    {
+      "frame_id": "frame_004",
+      "timestamp": "2026-12-01T14:20:00",
+      "location": "Courtyard",
+      "camera_position": "Central-Courtyard-360",
+      "drone_lat": 37.422050,
+      "drone_lon": -122.084120,
+      "altitude_m": 30.0,
+      "drone_status": "PATROLLING",
+      "description": "Frame 4: White sedan parked in normal visitor courtyard area."
+    },
+    {
+      "frame_id": "frame_005",
+      "timestamp": "2026-12-01T16:45:00",
+      "location": "Main Gate",
+      "camera_position": "North-Gate-Wide",
+      "drone_lat": 37.422005,
+      "drone_lon": -122.084010,
+      "altitude_m": 26.0,
+      "drone_status": "PATROLLING",
+      "description": "Frame 5: Blue Ford F150 entering the property again near the main gate."
+    },
+    {
+      "frame_id": "frame_006",
+      "timestamp": "2026-12-01T18:30:00",
+      "location": "Restricted Zone",
+      "camera_position": "South-Perimeter-Thermal",
+      "drone_lat": 37.421750,
+      "drone_lon": -122.084300,
+      "altitude_m": 18.0,
+      "drone_status": "INVESTIGATING",
+      "description": "Frame 6: A person walking through a restricted zone near the back fence."
+    },
+    {
+      "frame_id": "frame_007",
+      "timestamp": "2026-12-01T23:55:00",
+      "location": "Main Gate",
+      "camera_position": "North-Gate-NightIR",
+      "drone_lat": 37.421995,
+      "drone_lon": -122.084005,
+      "altitude_m": 20.0,
+      "drone_status": "ALERT_HOVER",
+      "description": "Frame 7: A person standing near the main gate at night."
+    },
+    {
+      "frame_id": "frame_008",
+      "timestamp": "2026-12-02T00:01:00",
+      "location": "Main Gate",
+      "camera_position": "North-Gate-NightIR",
+      "drone_lat": 37.421996,
+      "drone_lon": -122.084004,
+      "altitude_m": 19.5,
+      "drone_status": "ALERT_HOVER",
+      "description": "Frame 8: A person standing near the gate at midnight, loitering."
+    }
+  ]
+}
